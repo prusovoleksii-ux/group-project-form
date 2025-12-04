@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./support.css">
+    <title>Support</title>
+</head>
+<body>
+    <section class="support">
+        <div class="container">
+            <div class="support-text-container">
+                <h2 class="subheading">Залишились питання? Зв'яжіться з нами!</h2>
+                <p class="small-text">Ми тут, щоб допомогти!</p>
+                <form class="support-form">
+                    <label class="support-form-label">
+                        Ім'я
+                        <input type="text" 
+                                name="name" 
+                                placeholder="Іван"
+                                required>
+                    </label>
+                    <label class="support-form-label">
+                        Електронна пошта
+                        <input type="email" 
+                                name="email" 
+                                min="5"
+                                max="64"
+                                placeholder="hello@ecotote.com"
+                                required>
+                    </label>
+                    <label class="support-form-label">
+                        Повідомлення
+                        <textarea name="message" 
+                                rows="6" 
+                                max="500"
+                                placeholder="Введіть своє повідомлення..."
+                                required></textarea>
+                    </label>
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+            <div class="support-img"></div>
+        </div>
+    </section>
+</body>
+</html>
